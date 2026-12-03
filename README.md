@@ -1,2 +1,1 @@
-# .github
-★★★★★ × PARADOX [SOURCE CODE]
+# ★★★★★ × PARADOX
