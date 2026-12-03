@@ -1,0 +1,2 @@
+# .github
+★★★★★ × PARADOX [SOURCE CODE]
